@@ -1,0 +1,15 @@
+C:\Projects\SomaDosNumeros\SomaDosNumeros\bin\Debug\net8.0\SomaDosNumeros.exe
+C:\Projects\SomaDosNumeros\SomaDosNumeros\bin\Debug\net8.0\SomaDosNumeros.deps.json
+C:\Projects\SomaDosNumeros\SomaDosNumeros\bin\Debug\net8.0\SomaDosNumeros.runtimeconfig.json
+C:\Projects\SomaDosNumeros\SomaDosNumeros\bin\Debug\net8.0\SomaDosNumeros.dll
+C:\Projects\SomaDosNumeros\SomaDosNumeros\bin\Debug\net8.0\SomaDosNumeros.pdb
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.AssemblyInfoInputs.cache
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.AssemblyInfo.cs
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.csproj.CoreCompileInputs.cache
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.dll
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\refint\SomaDosNumeros.dll
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.pdb
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.genruntimeconfig.cache
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\ref\SomaDosNumeros.dll
+C:\Projects\SomaDosNumeros\SomaDosNumeros\obj\Debug\net8.0\SomaDosNumeros.sourcelink.json

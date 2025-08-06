@@ -1,0 +1,14 @@
+C:\Projects\Imc\Imc\bin\Debug\net8.0\Imc.exe
+C:\Projects\Imc\Imc\bin\Debug\net8.0\Imc.deps.json
+C:\Projects\Imc\Imc\bin\Debug\net8.0\Imc.runtimeconfig.json
+C:\Projects\Imc\Imc\bin\Debug\net8.0\Imc.dll
+C:\Projects\Imc\Imc\bin\Debug\net8.0\Imc.pdb
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.AssemblyInfoInputs.cache
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.AssemblyInfo.cs
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.csproj.CoreCompileInputs.cache
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.dll
+C:\Projects\Imc\Imc\obj\Debug\net8.0\refint\Imc.dll
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.pdb
+C:\Projects\Imc\Imc\obj\Debug\net8.0\Imc.genruntimeconfig.cache
+C:\Projects\Imc\Imc\obj\Debug\net8.0\ref\Imc.dll
